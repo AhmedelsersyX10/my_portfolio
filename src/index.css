@@ -194,3 +194,12 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+.profile-portrait {
+  container-type: inline-size;
+  background: radial-gradient(ellipse at 52% 42%, #f0f3ff, #c6d2ed 70%, #aab9da);
+}
+
+.dark .profile-portrait {
+  background: radial-gradient(ellipse at 52% 42%, #465581, #212b49 64%, #12192d);
+}

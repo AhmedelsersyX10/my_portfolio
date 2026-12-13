@@ -34,35 +34,26 @@ export default function ProfileSection() {
           </h2>
         </div>
 
-        {/* Asymmetric Split: Floating Cutout Portrait + Bio/Capabilities */}
+        {/* Portrait and capabilities */}
         <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12">
           {/* Portrait Stage */}
           <div className="lg:col-span-5">
-            <div className="relative mx-auto max-w-[380px] overflow-hidden rounded-[2rem] border border-[var(--line)] bg-[var(--surface)] p-6 shadow-[var(--shadow-editorial)]">
-              <div className="editorial-grid-bg pointer-events-none absolute inset-0 opacity-45" />
-
-              {/* Diagonal Light Sheen */}
-              <div className="animate-sheen pointer-events-none absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-transparent via-white/40 to-transparent" />
-
-              <div className="relative flex flex-col items-center pt-4">
-                <img
-                  src={asset("portrait-cutout.webp")}
-                  alt={t.brandName}
-                  className="animate-float-gentle relative z-10 h-72 w-auto object-contain drop-shadow-[0_18px_28px_rgba(0,0,0,0.18)] sm:h-80"
-                />
-
-                {/* Floating Engineering Tool Chips */}
-                <div className="relative z-20 mt-4 flex flex-wrap justify-center gap-2">
-                  {t.profile.floatingChips.map((chip) => (
-                    <span
-                      key={chip}
-                      className="rounded-full border border-[var(--line)] bg-[var(--bg)]/90 px-3 py-1 font-mono-num text-xs font-semibold text-[var(--ink)] shadow-sm backdrop-blur-sm"
-                    >
-                      {chip}
-                    </span>
-                  ))}
-                </div>
-              </div>
+            <div className="profile-portrait relative isolate mx-auto aspect-[4/5] max-w-[380px] overflow-hidden rounded-[2rem] border border-[var(--line)] shadow-[var(--shadow-editorial)]">
+              <img
+                src={asset("portrait-cutout.webp")}
+                alt={t.brandName}
+                width="900"
+                height="812"
+                className="absolute left-1/2 top-[-1%] w-[170%] max-w-none -translate-x-[48%]"
+              />
+              <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-[#080d1c] via-[#080d1c]/65 to-transparent" />
+              <ul dir="ltr" className="absolute inset-x-0 bottom-[6%] flex items-center justify-center gap-[0.65em] text-[clamp(10px,3cqw,12px)] font-semibold text-white">
+                {t.profile.floatingChips.map((chip) => (
+                  <li key={chip} className="flex items-center gap-[0.65em] before:size-[3px] before:rounded-full before:bg-indigo-300 first:before:hidden">
+                    {chip}
+                  </li>
+                ))}
+              </ul>
             </div>
 
             {/* CV Actions */}
