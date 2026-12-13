@@ -221,20 +221,26 @@ export default function ProjectCaseStudyModal({ project, onClose }) {
               <ArrowUpRight className="h-4 w-4" />
             </a>
 
-            <a
-              href={project.storeUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90"
-              style={{ backgroundColor: project.accent }}
-            >
-              <span>
-                {project.storeType === "play"
-                  ? t.stage.visitPlayStore
-                  : t.stage.visitReleasePage}
+            {project.storeUrl ? (
+              <a
+                href={project.storeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+                style={{ backgroundColor: project.accent }}
+              >
+                <span>
+                  {project.storeType === "play"
+                    ? t.stage.visitPlayStore
+                    : t.stage.visitReleasePage}
+                </span>
+                <ArrowUpRight className="h-4 w-4" />
+              </a>
+            ) : (
+              <span className="inline-flex rounded-full border px-4 py-2 text-sm font-semibold">
+                {t.stage.testing}
               </span>
-              <ArrowUpRight className="h-4 w-4" />
-            </a>
+            )}
           </div>
         </div>
       </div>

@@ -142,20 +142,26 @@ export default function ProjectsCatalogSection({ onOpenCaseStudy }) {
                       <span>{t.catalog.caseStudyBtn}</span>
                     </button>
 
-                    <a
-                      href={project.storeUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold text-white transition-opacity hover:opacity-90"
-                      style={{ backgroundColor: project.accent }}
-                    >
-                      <span>
-                        {project.storeType === "play"
-                          ? t.catalog.liveBtnPlay
-                          : t.catalog.liveBtnWeb}
+                    {project.storeUrl ? (
+                      <a
+                        href={project.storeUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold text-white transition-opacity hover:opacity-90"
+                        style={{ backgroundColor: project.accent }}
+                      >
+                        <span>
+                          {project.storeType === "play"
+                            ? t.catalog.liveBtnPlay
+                            : t.catalog.liveBtnWeb}
+                        </span>
+                        <ArrowUpRight className="h-3.5 w-3.5" />
+                      </a>
+                    ) : (
+                      <span className="inline-flex rounded-full border px-4 py-2 text-sm font-semibold">
+                        {t.stage.testing}
                       </span>
-                      <ArrowUpRight className="h-3.5 w-3.5" />
-                    </a>
+                    )}
                   </div>
                 </div>
               </div>

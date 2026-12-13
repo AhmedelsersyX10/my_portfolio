@@ -178,20 +178,26 @@ export default function AppStageSection({ onOpenCaseStudy }) {
 
               {/* Actions */}
               <div className="flex flex-wrap items-center gap-3 pt-2">
-                <a
-                  href={project.storeUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-white shadow-md transition-transform hover:-translate-y-0.5"
-                  style={{ backgroundColor: project.accent }}
-                >
-                  <span>
-                    {project.storeType === "play"
-                      ? t.stage.visitPlayStore
-                      : t.stage.visitReleasePage}
+                {project.storeUrl ? (
+                  <a
+                    href={project.storeUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-white shadow-md transition-transform hover:-translate-y-0.5"
+                    style={{ backgroundColor: project.accent }}
+                  >
+                    <span>
+                      {project.storeType === "play"
+                        ? t.stage.visitPlayStore
+                        : t.stage.visitReleasePage}
+                    </span>
+                    <ArrowUpRight className="h-4 w-4" />
+                  </a>
+                ) : (
+                  <span className="inline-flex rounded-full border px-4 py-2 text-sm font-semibold">
+                    {t.stage.testing}
                   </span>
-                  <ArrowUpRight className="h-4 w-4" />
-                </a>
+                )}
 
                 <button
                   type="button"

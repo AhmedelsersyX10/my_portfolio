@@ -25,9 +25,9 @@ export const translations = {
       teaser: "صمّم مخطط تطبيقك الهندسي في القسم 03",
       whatsappIntro:
         "مرحباً أحمد، تصفحت البورتفوليو الخاص بك وأود مناقشة فكرة مشروع تطبيق جديد.",
-      badges: ["Clean Architecture", "Offline-First AI", "Google Play Apps"],
+      badges: ["Clean Architecture", "Offline-First AI", "Google Play"],
       stats: [
-        { value: 6, prefix: "", suffix: "", label: "تطبيقات إنتاجية منشورة" },
+        { value: 6, prefix: "", suffix: "", label: "تطبيقات طوّرتها" },
         { value: 2, prefix: "", suffix: "", label: "سنتان خبرة في Flutter وهندسة التطبيقات" },
         { value: 1400, prefix: "+", suffix: "", label: "اختبار برمجي مؤتمت وتغطية هندسية" },
       ],
@@ -35,10 +35,11 @@ export const translations = {
     stage: {
       chapter: "01",
       eyebrow: "منصة استعراض التطبيقات",
-      title: "ستة منتجات هندسية متكاملة",
+      title: "تطبيقان متاحان وأربعة قيد الاختبار",
       subtitle:
-        "تصفّح التطبيقات المنشورة في تجربة تفاعلية واحدة؛ انتقل بين الشاشات الحقيقية بالعربية والإنجليزية واطّلع على قصة البناء التقني.",
+        "غيث المسلم وSnapSave متاحان الآن. آيات وأثير وإتقان ومصروفاتي قيد الاختبار.",
       openCaseStudy: "استعراض دراسة الحالة",
+      testing: "قيد الاختبار",
       visitPlayStore: "فتح على Google Play",
       visitReleasePage: "فتح صفحة الإصدارات الرسمية",
       screensHint: "تصفّح شاشات التطبيق",
@@ -46,7 +47,7 @@ export const translations = {
     catalog: {
       chapter: "02",
       eyebrow: "كتالوج المشاريع",
-      title: "الأعمال المنشورة ودراسات الحالة",
+      title: "التطبيقات ودراسات الحالة",
       subtitle:
         "كل تطبيق في هذه القائمة مبني بمعمارية Feature-First Clean Architecture ومصمم ليعمل بكفاءة عالية على أرض الواقع.",
       filters: [
@@ -95,7 +96,7 @@ export const translations = {
       eyebrow: "الهوية الهندسية والمسيرة",
       title: "خبرة تجمع بين دقة الواجهة وصلابة البنية",
       bio:
-        "أحمد حسام السرسى — مطور ومهندس تطبيقات Flutter بخبرة تتجاوز سنتين في بناء منتجات رقمية متكاملة. بدأت رحلتي بأساسيات C++ ثم تخصصت في تطوير تطبيقات الموبايل متعددة المنصات باستخدام Flutter وDart، وصولاً إلى إطلاق تطبيقات تعمل دون إنترنت وتضم نماذج ذكاء اصطناعي محلية ومحركات صوت وفيديو مخصصة.",
+        "أنا أحمد حسام السرسى، مهندس تطبيقات Flutter بخبرة تتجاوز سنتين. أطلقت غيث المسلم وSnapSave، وأختبر حالياً أربعة تطبيقات تشمل التحقق الصوتي من التلاوة وإدارة المصروفات.",
       capabilitiesTitle: "ما أتقنه في كل مشروع",
       capabilities: [
         {
@@ -134,16 +135,16 @@ export const translations = {
         {
           role: "Flutter Developer Intern",
           org: "Pioneers Solutions",
-          period: "أبريل 2026 — الحاضر",
+          period: "بدأ في أبريل 2026 · شهران",
           location: "المنوفية، مصر (هجين)",
-          desc: "تطوير تطبيقات Flutter إنتاجية ضمن فريق هندسي، وتطبيق Clean Architecture وBLoC/Cubit ومراجعة الكود.",
+          desc: "أكملت تدريباً لمدة شهرين ضمن فريق تطوير Flutter، وطبّقت Clean Architecture وBLoC/Cubit وشاركت في مراجعة الكود.",
         },
         {
           role: "Flutter Product Engineer (Freelance)",
           org: "العمل الحر ومنتجات Google Play",
           period: "2024 — الحاضر",
           location: "عن بُعد",
-          desc: "تصميم وتطوير ونشر تطبيقات Flutter متكاملة للعملاء وعلى متجر Google Play في مجالات القرآن الكريم، المالية، والأدوات.",
+          desc: "أصمم وأطوّر تطبيقات Flutter بالعربية والإنجليزية، وأتابع اختبارها وتجهيزها للنشر.",
         },
         {
           role: "Self-Taught Software Developer",
@@ -231,9 +232,9 @@ export const translations = {
       teaser: "Build your interactive app blueprint in Section 03",
       whatsappIntro:
         "Hi Ahmed, I reviewed your portfolio and would like to discuss a new Flutter mobile app project.",
-      badges: ["Clean Architecture", "Offline-First AI", "Google Play Apps"],
+      badges: ["Clean Architecture", "Offline-First AI", "Google Play"],
       stats: [
-        { value: 6, prefix: "", suffix: "", label: "Production Apps Shipped" },
+        { value: 6, prefix: "", suffix: "", label: "Apps Built" },
         { value: 2, prefix: "", suffix: "", label: "Years Building with Flutter" },
         { value: 1400, prefix: "+", suffix: "", label: "Automated Tests Across Apps" },
       ],
@@ -241,10 +242,11 @@ export const translations = {
     stage: {
       chapter: "01",
       eyebrow: "Interactive App Stage",
-      title: "Six Production Mobile Products",
+      title: "Two released, four in testing",
       subtitle:
-        "Explore my shipped apps inside an interactive stage — switch between real Arabic & English screens and inspect the engineering behind each release.",
+        "Ghaith Muslim and SnapSave are available now. Ayaat, Athir, Itqan and My Expenses are in testing.",
       openCaseStudy: "Read Case Study",
+      testing: "In testing",
       visitPlayStore: "Open on Google Play",
       visitReleasePage: "Open Official Releases Page",
       screensHint: "Browse App Screens",
@@ -252,9 +254,9 @@ export const translations = {
     catalog: {
       chapter: "02",
       eyebrow: "Work Catalog",
-      title: "Shipped Apps & Case Studies",
+      title: "Apps & Case Studies",
       subtitle:
-        "Every application is engineered with Feature-First Clean Architecture, crisp localization, and production reliability.",
+        "Explore the features, architecture and screenshots of each app.",
       filters: [
         { id: "all", label: "All (6)" },
         { id: "islamic", label: "Quran & Islamic" },
@@ -271,7 +273,7 @@ export const translations = {
       solution: "Architecture & Engineering Solution",
       highlights: "Core Technical Highlights",
       metrics: "Verified Codebase Metrics",
-      gallery: "Live Store Screenshots",
+      gallery: "App Screenshots",
       screensUnit: "screens",
       prevScreen: "Previous screen",
       nextScreen: "Next screen",
@@ -282,7 +284,7 @@ export const translations = {
       eyebrow: "Interactive Project Lab",
       title: "Design Your App Blueprint Before Coding",
       subtitle:
-        "Select your product category, engineering capabilities, and delivery scale to generate an architecture blueprint backed by my shipped apps — ready to send directly via WhatsApp.",
+        "Select your product category, engineering capabilities, and delivery scale to generate an architecture blueprint backed by my projects — ready to send directly via WhatsApp.",
       step1Title: "1. Target Product Category",
       step2Title: "2. Technical Capabilities",
       step3Title: "3. Build & Delivery Scope",
@@ -290,7 +292,7 @@ export const translations = {
       archLabel: "Recommended Architecture",
       stackLabel: "Proven Flutter Stack",
       phasesLabel: "Execution Roadmap",
-      referenceLabel: "Reference Shipped App",
+      referenceLabel: "Reference App",
       copyBtn: "Copy Technical Brief",
       copiedBtn: "Copied to Clipboard",
       whatsappBtn: "Send Blueprint on WhatsApp",
@@ -301,7 +303,7 @@ export const translations = {
       eyebrow: "Engineering Profile",
       title: "Crafted UI precision backed by resilient architecture",
       bio:
-        "I'm Ahmed Hossam Elsersy, a Flutter Mobile Product Engineer with 2+ years of hands-on experience building scalable mobile applications. Starting from C++ fundamentals into Dart and Flutter, I have shipped offline-first Quran apps, on-device voice AI tools, multi-wallet finance trackers, and native media utilities.",
+        "I'm Ahmed Hossam Elsersy, a Flutter engineer with 2+ years of experience. I released Ghaith Muslim and SnapSave and am testing four more apps, including an offline recitation checker and a personal finance tracker.",
       capabilitiesTitle: "What I bring to every build",
       capabilities: [
         {
@@ -340,16 +342,16 @@ export const translations = {
         {
           role: "Flutter Developer Intern",
           org: "Pioneers Solutions",
-          period: "April 2026 — Present",
+          period: "Started April 2026 · 2 months",
           location: "Menoufia, Egypt (Hybrid)",
-          desc: "Contributing to production Flutter applications within an engineering team, applying Clean Architecture and BLoC/Cubit.",
+          desc: "Completed a two-month internship building Flutter features with the mobile team using Clean Architecture and BLoC/Cubit.",
         },
         {
           role: "Flutter Product Engineer (Freelance)",
           org: "Freelance & Google Play Publishing",
           period: "2024 — Present",
           location: "Remote",
-          desc: "Designing, architecting, and shipping full-cycle Flutter apps for clients and Google Play across Islamic, finance, and utility niches.",
+          desc: "Design and develop Arabic and English Flutter apps, manage testing and prepare releases.",
         },
         {
           role: "Self-Taught Software Developer",
