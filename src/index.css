@@ -1,0 +1,196 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-emerald: var(--emerald);
+  --color-background: var(--bg);
+  --color-foreground: var(--ink);
+}
+
+:root {
+  --bg: #f7f7f9;
+  --surface: #ffffff;
+  --surface-alt: #efeff4;
+  --ink: #181820;
+  --muted: #5c5c6b;
+  --line: #e2e2ec;
+  --accent: #4353e8;
+  --accent-soft: rgba(67, 83, 232, 0.1);
+  --emerald: #0e9f6e;
+  --emerald-soft: rgba(14, 159, 110, 0.12);
+  --aurora-a: rgba(67, 83, 232, 0.12);
+  --aurora-b: rgba(14, 159, 110, 0.11);
+  --aurora-c: rgba(207, 196, 255, 0.25);
+  --glass: rgba(247, 247, 249, 0.84);
+  --shadow-editorial: 0 24px 60px -28px rgba(24, 24, 32, 0.16);
+  --shadow-card: 0 10px 30px -18px rgba(24, 24, 32, 0.12);
+}
+
+.dark {
+  --bg: #111116;
+  --surface: #181820;
+  --surface-alt: #21212c;
+  --ink: #ececf2;
+  --muted: #9898a8;
+  --line: #292936;
+  --accent: #8b96ff;
+  --accent-soft: rgba(139, 150, 255, 0.14);
+  --emerald: #34d399;
+  --emerald-soft: rgba(52, 211, 153, 0.14);
+  --aurora-a: rgba(139, 150, 255, 0.14);
+  --aurora-b: rgba(52, 211, 153, 0.11);
+  --aurora-c: rgba(67, 83, 232, 0.1);
+  --glass: rgba(17, 17, 22, 0.82);
+  --shadow-editorial: 0 28px 70px -24px rgba(0, 0, 0, 0.65);
+  --shadow-card: 0 12px 34px -18px rgba(0, 0, 0, 0.5);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg);
+    color: var(--ink);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: "IBM Plex Sans Arabic", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+
+  html[dir="ltr"] body {
+    font-family: "Plus Jakarta Sans", "IBM Plex Sans Arabic", -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  html[dir="rtl"] :not(.font-mono-num):not([dir="ltr"]) {
+    letter-spacing: 0 !important;
+  }
+
+  section[id] {
+    scroll-margin-top: 5.5rem;
+  }
+
+  ::selection {
+    background-color: var(--accent);
+    color: #ffffff;
+  }
+}
+
+.font-editorial {
+  font-family: "Playfair Display", "IBM Plex Sans Arabic", Georgia, serif;
+}
+
+.font-calligraphy {
+  font-family: "Aref Ruqaa", "IBM Plex Sans Arabic", serif;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.editorial-grid-bg {
+  background-image:
+    linear-gradient(to right, var(--line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--line) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.aurora-backdrop {
+  background:
+    radial-gradient(42rem 28rem at 15% 15%, var(--aurora-c), transparent 70%),
+    radial-gradient(36rem 26rem at 85% 20%, var(--aurora-a), transparent 72%),
+    radial-gradient(34rem 24rem at 60% 85%, var(--aurora-b), transparent 72%);
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes sheenSweep {
+  0% {
+    transform: translateX(-140%) skewX(-22deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.25;
+  }
+  55% {
+    transform: translateX(220%) skewX(-22deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(220%) skewX(-22deg);
+    opacity: 0;
+  }
+}
+
+@keyframes stageSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-float-gentle {
+  animation: floatGentle 6.5s ease-in-out infinite;
+}
+
+.animate-sheen {
+  animation: sheenSweep 7s ease-in-out infinite;
+}
+
+.animate-stage-in {
+  animation: stageSlideIn 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Custom hairline scrollbar for galleries */
+.thin-scroll::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+.thin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-float-gentle,
+  .animate-sheen,
+  .animate-stage-in,
+  .animate-pulse {
+    animation: none !important;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
