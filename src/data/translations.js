@@ -27,7 +27,7 @@ export const translations = {
         "مرحباً أحمد، تصفحت البورتفوليو الخاص بك وأود مناقشة فكرة مشروع تطبيق جديد.",
       badges: ["Clean Architecture", "Offline-First AI", "Google Play"],
       stats: [
-        { value: 6, prefix: "", suffix: "", label: "تطبيقات طوّرتها" },
+        { value: 8, prefix: "", suffix: "", label: "تطبيقات طوّرتها" },
         { value: 2, prefix: "", suffix: "", label: "سنتان خبرة في Flutter وهندسة التطبيقات" },
         { value: 1400, prefix: "+", suffix: "", label: "اختبار برمجي مؤتمت وتغطية هندسية" },
       ],
@@ -35,9 +35,9 @@ export const translations = {
     stage: {
       chapter: "01",
       eyebrow: "منصة استعراض التطبيقات",
-      title: "تطبيقان متاحان وأربعة قيد الاختبار",
+      title: "تطبيقان متاحان وستة قيد الاختبار",
       subtitle:
-        "غيث المسلم وSnapSave متاحان الآن. آيات وأثير وإتقان ومصروفاتي قيد الاختبار.",
+        "غيث المسلم وSnapSave متاحان الآن. آيات وأثير وإتقان وSpendly وSnapPDF وPlayBox قيد الاختبار.",
       openCaseStudy: "استعراض دراسة الحالة",
       testing: "قيد الاختبار",
       visitPlayStore: "فتح على Google Play",
@@ -51,10 +51,11 @@ export const translations = {
       subtitle:
         "كل تطبيق في هذه القائمة مبني بمعمارية Feature-First Clean Architecture ومصمم ليعمل بكفاءة عالية على أرض الواقع.",
       filters: [
-        { id: "all", label: "الكل (6)" },
+        { id: "all", label: "الكل (8)" },
         { id: "islamic", label: "تطبيقات قرآنية وإسلامية" },
         { id: "finance", label: "المالية والإنتاجية" },
         { id: "media", label: "أدوات وميديا" },
+        { id: "games", label: "ألعاب" },
       ],
       caseStudyBtn: "دراسة الحالة والشاشات",
       liveBtnPlay: "Google Play",
@@ -96,7 +97,7 @@ export const translations = {
       eyebrow: "الهوية الهندسية والمسيرة",
       title: "خبرة تجمع بين دقة الواجهة وصلابة البنية",
       bio:
-        "أنا أحمد حسام السرسى، مهندس تطبيقات Flutter بخبرة تتجاوز سنتين. أطلقت غيث المسلم وSnapSave، وأختبر حالياً أربعة تطبيقات تشمل التحقق الصوتي من التلاوة وإدارة المصروفات.",
+        "أنا أحمد حسام السرسى، مهندس تطبيقات Flutter بخبرة تتجاوز سنتين. أطلقت غيث المسلم وSnapSave، وأختبر حالياً ستة تطبيقات تشمل التحقق الصوتي من التلاوة وإدارة المصروفات وأدوات PDF والألعاب.",
       capabilitiesTitle: "ما أتقنه في كل مشروع",
       capabilities: [
         {
@@ -234,7 +235,7 @@ export const translations = {
         "Hi Ahmed, I reviewed your portfolio and would like to discuss a new Flutter mobile app project.",
       badges: ["Clean Architecture", "Offline-First AI", "Google Play"],
       stats: [
-        { value: 6, prefix: "", suffix: "", label: "Apps Built" },
+        { value: 8, prefix: "", suffix: "", label: "Apps Built" },
         { value: 2, prefix: "", suffix: "", label: "Years Building with Flutter" },
         { value: 1400, prefix: "+", suffix: "", label: "Automated Tests Across Apps" },
       ],
@@ -242,9 +243,9 @@ export const translations = {
     stage: {
       chapter: "01",
       eyebrow: "Interactive App Stage",
-      title: "Two released, four in testing",
+      title: "Two released, six in testing",
       subtitle:
-        "Ghaith Muslim and SnapSave are available now. Ayaat, Athir, Itqan and My Expenses are in testing.",
+        "Ghaith Muslim and SnapSave are available now. Ayaat, Athir, Itqan, Spendly, SnapPDF and PlayBox are in testing.",
       openCaseStudy: "Read Case Study",
       testing: "In testing",
       visitPlayStore: "Open on Google Play",
@@ -258,10 +259,11 @@ export const translations = {
       subtitle:
         "Explore the features, architecture and screenshots of each app.",
       filters: [
-        { id: "all", label: "All (6)" },
+        { id: "all", label: "All (8)" },
         { id: "islamic", label: "Quran & Islamic" },
         { id: "finance", label: "Finance & Productivity" },
         { id: "media", label: "Media & Utilities" },
+        { id: "games", label: "Games" },
       ],
       caseStudyBtn: "Case Study & Screens",
       liveBtnPlay: "Google Play",
@@ -303,7 +305,7 @@ export const translations = {
       eyebrow: "Engineering Profile",
       title: "Crafted UI precision backed by resilient architecture",
       bio:
-        "I'm Ahmed Hossam Elsersy, a Flutter engineer with 2+ years of experience. I released Ghaith Muslim and SnapSave and am testing four more apps, including an offline recitation checker and a personal finance tracker.",
+        "I'm Ahmed Hossam Elsersy, a Flutter engineer with 2+ years of experience. I released Ghaith Muslim and SnapSave and am testing six more apps, including an offline recitation checker, a personal finance tracker, a PDF toolkit, and offline mini-games.",
       capabilitiesTitle: "What I bring to every build",
       capabilities: [
         {

@@ -9,7 +9,7 @@ export const appCategories = [
     id: "fintech",
     title: { ar: "تطبيق مالي / متاجر", en: "Finance / Commerce App" },
     subtitle: { ar: "محافظ، مبيعات، رسوم بيانية، وتقارير", en: "Wallets, analytics, orders & PDF invoices" },
-    refAppId: "expenses",
+    refAppId: "spendly",
   },
   {
     id: "media",
