@@ -1,13 +1,13 @@
+import catalog from "./catalog.json";
+
 const seq = (prefix, count = 8) =>
   Array.from({ length: count }, (_, idx) => `${prefix}/${String(idx + 1).padStart(2, "0")}.webp`);
 
-export const projectsData = [
+const caseStudies = [
   {
     id: "ghaith",
     number: "01",
     category: "islamic",
-    storeType: "play",
-    storeUrl: "https://play.google.com/store/apps/details?id=com.ghaith.muslim.app",
     accent: "#8C2338",
     stageTintLight: "#FAF0F2",
     stageTintDark: "#241318",
@@ -64,8 +64,6 @@ export const projectsData = [
     id: "ayaat",
     number: "02",
     category: "islamic",
-    storeType: "testing",
-    storeUrl: null,
     accent: "#C59B42",
     stageTintLight: "#F9F5EA",
     stageTintDark: "#211C12",
@@ -122,8 +120,6 @@ export const projectsData = [
     id: "athir",
     number: "03",
     category: "islamic",
-    storeType: "testing",
-    storeUrl: null,
     accent: "#10B981",
     stageTintLight: "#ECF9F4",
     stageTintDark: "#0F221C",
@@ -138,9 +134,9 @@ export const projectsData = [
     },
     name: {
       ar: "أثير — تلاوات القرآن الكريم",
-      en: "Athir: Quran Recitations",
+      en: "Atheer: Quran Recitations",
     },
-    watermark: "ATHIR",
+    watermark: "ATHEER",
     tagline: {
       ar: "استمع لـ 244 قارئاً بـ 16 رواية مع أصوات الطبيعة والتحميل دون إنترنت",
       en: "Stream 244 Quran reciters across 16 Riwayat with ambient mixer & offline mode",
@@ -180,8 +176,6 @@ export const projectsData = [
     id: "itqan",
     number: "04",
     category: "islamic",
-    storeType: "testing",
-    storeUrl: null,
     accent: "#1D6FE8",
     stageTintLight: "#EDF4FF",
     stageTintDark: "#121D32",
@@ -238,8 +232,6 @@ export const projectsData = [
     id: "snapsave",
     number: "05",
     category: "media",
-    storeType: "github",
-    storeUrl: "https://ahmedelsersyx10.github.io/snapsave-releases/",
     accent: "#00C2A8",
     stageTintLight: "#EAFAF7",
     stageTintDark: "#0B1B1D",
@@ -296,8 +288,6 @@ export const projectsData = [
     id: "spendly",
     number: "06",
     category: "finance",
-    storeType: "testing",
-    storeUrl: null,
     accent: "#0D9488",
     stageTintLight: "#E9F7F5",
     stageTintDark: "#0B2220",
@@ -354,8 +344,6 @@ export const projectsData = [
     id: "snappdf",
     number: "07",
     category: "media",
-    storeType: "testing",
-    storeUrl: null,
     accent: "#0B63F6",
     stageTintLight: "#EDF4FF",
     stageTintDark: "#0D1C36",
@@ -412,8 +400,6 @@ export const projectsData = [
     id: "playbox",
     number: "08",
     category: "games",
-    storeType: "testing",
-    storeUrl: null,
     accent: "#6D28D9",
     stageTintLight: "#F3EEFF",
     stageTintDark: "#1B1130",
@@ -466,4 +452,296 @@ export const projectsData = [
       { label: { ar: "الاختبارات", en: "Unit Tests" }, value: "39" },
     ],
   },
+  {
+    id: "billcraft",
+    number: "09",
+    category: "finance",
+    accent: "#076470",
+    stageTintLight: "#07647010",
+    stageTintDark: "#151a2a",
+    icon: "studio/icons/billcraft.webp",
+    banner: {
+      ar: "studio/media/billcraft-feature-ar.webp",
+      en: "studio/media/billcraft-feature-en.webp"
+    },
+    screens: {
+      ar: seq("studio/screenshots/billcraft/ar"),
+      en: seq("studio/screenshots/billcraft/en")
+    },
+    name: {
+      ar: "BillCraft",
+      en: "BillCraft"
+    },
+    watermark: "BILLCRAFT",
+    tagline: {
+      ar: "PDF · فواتير وعروض أسعار",
+      en: "Invoices and estimates"
+    },
+    summary: {
+      ar: "أنشئ فواتير وعروض أسعار بصيغة PDF.",
+      en: "Create PDF invoices, estimates and receipts."
+    },
+    challenge: {
+      ar: "إصدار مستندات متسقة دون إعادة كتابة بيانات العميل أو حساب الضريبة يدويًا.",
+      en: "Avoid retyping customer information or calculating tax for every new document."
+    },
+    solution: {
+      ar: "قوالب قابلة لإعادة الاستخدام وترقيم تلقائي مع حساب الخصومات والضرائب قبل تصدير المستند.",
+      en: "Reusable templates, sequential numbering and automatic tax and discount calculations before PDF export."
+    },
+    highlights: {
+      ar: [
+        "فواتير وإيصالات",
+        "عروض أسعار",
+        "عمل دون اتصال"
+      ],
+      en: [
+        "Invoices and receipts",
+        "Estimates",
+        "Offline access"
+      ]
+    },
+    stack: [
+      "PDF",
+      "Offline",
+      "Templates"
+    ],
+    metrics: [
+      {
+        label: {
+          ar: "شاشات العرض",
+          en: "Preview screens"
+        },
+        value: "8"
+      },
+      {
+        label: {
+          ar: "لغات العرض",
+          en: "Preview languages"
+        },
+        value: "AR / EN"
+      }
+    ]
+  },
+  {
+    id: "focusloop",
+    number: "10",
+    category: "finance",
+    accent: "#5542c9",
+    stageTintLight: "#5542c910",
+    stageTintDark: "#151a2a",
+    icon: "focusloop-icon-v2.webp",
+    banner: {
+      ar: "studio/media/focusloop-feature-ar.webp",
+      en: "studio/media/focusloop-feature-en.webp"
+    },
+    screens: {
+      ar: seq("studio/screenshots/focusloop/ar"),
+      en: seq("studio/screenshots/focusloop/en")
+    },
+    name: {
+      ar: "FocusLoop",
+      en: "FocusLoop"
+    },
+    watermark: "FOCUSLOOP",
+    tagline: {
+      ar: "وقت هادئ للعمل والعادات اليومية",
+      en: "A timer for deep work"
+    },
+    summary: {
+      ar: "نظّم جلسات التركيز وتابع عاداتك اليومية.",
+      en: "Plan focus sessions and build daily habits."
+    },
+    challenge: {
+      ar: "متابعة الجلسة أثناء التنقل بين التطبيقات دون فقدان التركيز.",
+      en: "Keep a session going when the user changes apps."
+    },
+    solution: {
+      ar: "يعمل المؤقّت في الخلفية ويربط جلسات العمل بقائمة المهام والعادات اليومية.",
+      en: "A background timer ties focus sessions to daily tasks and habits."
+    },
+    highlights: {
+      ar: [
+        "جلسات مرنة ومحددة",
+        "أصوات محيطية",
+        "تتبّع العادات"
+      ],
+      en: [
+        "Timed or open sessions",
+        "Ambient sound mixer",
+        "Habit streaks"
+      ]
+    },
+    stack: [
+      "Pomodoro",
+      "Flowtime",
+      "Audio"
+    ],
+    metrics: [
+      {
+        label: {
+          ar: "شاشات العرض",
+          en: "Preview screens"
+        },
+        value: "8"
+      },
+      {
+        label: {
+          ar: "لغات العرض",
+          en: "Preview languages"
+        },
+        value: "AR / EN"
+      }
+    ]
+  },
+  {
+    id: "vidzip",
+    number: "11",
+    category: "media",
+    accent: "#214dc9",
+    stageTintLight: "#214dc910",
+    stageTintDark: "#151a2a",
+    icon: "studio/icons/vidzip.webp",
+    banner: {
+      ar: "studio/media/vidzip-feature-ar.webp",
+      en: "studio/media/vidzip-feature-en.webp"
+    },
+    screens: {
+      ar: seq("studio/screenshots/vidzip/ar"),
+      en: seq("studio/screenshots/vidzip/en")
+    },
+    name: {
+      ar: "VidZip",
+      en: "VidZip"
+    },
+    watermark: "VIDZIP",
+    tagline: {
+      ar: "ضغط الوسائط على الجهاز",
+      en: "Local media tools"
+    },
+    summary: {
+      ar: "اضغط الفيديو بالحجم المطلوب واستخرج الصوت.",
+      en: "Compress videos to a target size or extract audio."
+    },
+    challenge: {
+      ar: "إعداد فيديو يناسب حدّ حجم الملف عند مشاركته.",
+      en: "Fit a video within a sharing limit."
+    },
+    solution: {
+      ar: "يختار المستخدم الحجم المطلوب أو قالبًا للمشاركة ويعالج المقطع محليًا.",
+      en: "Choose a target file size or a sharing preset and process the video locally."
+    },
+    highlights: {
+      ar: [
+        "تحديد الحجم بالميجابايت",
+        "استخراج الصوت",
+        "تصغير الصور دفعة واحدة"
+      ],
+      en: [
+        "Target size in MB",
+        "Audio extraction",
+        "Batch photo resizing"
+      ]
+    },
+    stack: [
+      "Video",
+      "MP3",
+      "Offline"
+    ],
+    metrics: [
+      {
+        label: {
+          ar: "شاشات العرض",
+          en: "Preview screens"
+        },
+        value: "8"
+      },
+      {
+        label: {
+          ar: "لغات العرض",
+          en: "Preview languages"
+        },
+        value: "AR / EN"
+      }
+    ]
+  },
+  {
+    id: "indexpharma",
+    number: "12",
+    category: "client",
+    accent: "#086548",
+    stageTintLight: "#08654810",
+    stageTintDark: "#151a2a",
+    icon: "studio/icons/indexpharma.webp",
+    banner: {
+      ar: "studio/media/indexpharma-feature-ar.webp",
+      en: "studio/media/indexpharma-feature-en.webp"
+    },
+    screens: {
+      ar: seq("studio/screenshots/indexpharma/ar"),
+      en: seq("studio/screenshots/indexpharma/en")
+    },
+    name: {
+      ar: "إندكس فارما",
+      en: "Index Pharma"
+    },
+    watermark: "INDEX PHARMA",
+    tagline: {
+      ar: "تجربة طلب من الصيدلية",
+      en: "Pharmacy orders"
+    },
+    summary: {
+      ar: "منصة صيدلية تتيح للعميل اختيار الفرع، والبحث في المخزون، ورفع الوصفة، ثم متابعة الطلب من هاتفه.",
+      en: "A pharmacy ordering app where customers choose a branch, check stock, upload prescriptions and track orders."
+    },
+    challenge: {
+      ar: "إظهار المنتجات المتاحة في الفرع المختار وتسهيل إرسال الوصفة ومتابعة الطلب.",
+      en: "Show branch-specific availability and make it easy to submit a prescription and follow an order."
+    },
+    solution: {
+      ar: "تبدأ الرحلة بتحديد الفرع ثم البحث في المنتجات أو رفع الوصفة وتنتهي بمتابعة حالة الطلب.",
+      en: "The flow starts with branch selection, then product search or prescription upload, followed by order tracking."
+    },
+    highlights: {
+      ar: [
+        "اختيار الفرع",
+        "البحث بالمادة الفعالة",
+        "متابعة الطلب"
+      ],
+      en: [
+        "Branch selection",
+        "Ingredient search",
+        "Order tracking"
+      ]
+    },
+    stack: [
+      "Inventory",
+      "Search",
+      "Order tracking"
+    ],
+    metrics: [
+      {
+        label: {
+          ar: "شاشات العرض",
+          en: "Preview screens"
+        },
+        value: "8"
+      },
+      {
+        label: {
+          ar: "لغات العرض",
+          en: "Preview languages"
+        },
+        value: "AR / EN"
+      }
+    ]
+  },
 ];
+
+export const projectsData = caseStudies.map(project => {
+  // Keep local asset paths for the original Athir gallery.
+  const key = project.id === "athir" ? "atheer" : project.id;
+  const app = catalog.find(entry => entry.id === key);
+  if (!app) throw new Error(`Missing studio catalog entry: ${key}`);
+  return { ...project, storeType: app.status, storeUrl: app.url || null };
+});

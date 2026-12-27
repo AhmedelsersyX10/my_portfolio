@@ -4,7 +4,7 @@ import { MonogramMark } from "@/components/brand/BrandSignature";
 import { useTheme } from "@/hooks/useTheme";
 import { useLocale } from "@/hooks/useLocale";
 import { translations } from "@/data/translations";
-import { buildWhatsappUrl } from "@/data/siteConfig";
+import { buildWhatsappUrl, siteConfig } from "@/data/siteConfig";
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -57,6 +57,7 @@ export default function Header() {
               <span>{item.label}</span>
             </button>
           ))}
+          <a href={`${siteConfig.companyUrl}?lang=${locale}`} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-semibold text-[var(--ink)] hover:text-[var(--accent)]"><span>Elsersy Labs</span><ArrowUpRight className="h-3.5 w-3.5" /></a>
         </nav>
 
         {/* Right Controls */}
@@ -116,7 +117,8 @@ export default function Header() {
                 <span className="font-mono-num text-xs text-[var(--muted)]">0{idx + 1}</span>
               </button>
             ))}
-          </nav>
+            <a href={`${siteConfig.companyUrl}?lang=${locale}`} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-semibold text-[var(--ink)] hover:text-[var(--accent)]"><span>Elsersy Labs</span><ArrowUpRight className="h-3.5 w-3.5" /></a>
+        </nav>
         </div>
       )}
     </header>

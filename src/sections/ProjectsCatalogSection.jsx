@@ -3,6 +3,7 @@ import { ArrowUpRight, Layers } from "lucide-react";
 import { useLocale } from "@/hooks/useLocale";
 import { translations } from "@/data/translations";
 import { projectsData } from "@/data/projectsData";
+import { siteConfig } from "@/data/siteConfig";
 import { asset } from "@/lib/assets";
 
 export default function ProjectsCatalogSection({ onOpenCaseStudy }) {
@@ -79,7 +80,7 @@ export default function ProjectsCatalogSection({ onOpenCaseStudy }) {
                   src={asset(project.banner[locale])}
                   alt={project.name[locale]}
                   loading="lazy"
-                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                  className={`h-full w-full ${project.banner[locale].startsWith("studio/") ? "object-contain" : "object-cover"} transition-transform duration-700 group-hover:scale-[1.03]`}
                 />
                 <div className="absolute inset-x-4 top-4 flex items-center justify-between">
                   <span className="font-mono-num rounded-full border border-white/25 bg-black/55 px-3 py-1 text-xs font-bold text-white backdrop-blur-md">
@@ -131,6 +132,7 @@ export default function ProjectsCatalogSection({ onOpenCaseStudy }) {
                     ))}
                   </div>
 
+                  <a href={`${siteConfig.companyUrl}${project.id === "athir" ? "atheer" : project.id}/?lang=${locale}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--accent)] hover:underline">{locale === "ar" ? "صفحة المشروع الرسمية" : "Official project page"} <ArrowUpRight className="h-4 w-4" /></a>
                   {/* Footer Actions */}
                   <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[var(--line)] pt-4">
                     <button
@@ -159,7 +161,7 @@ export default function ProjectsCatalogSection({ onOpenCaseStudy }) {
                       </a>
                     ) : (
                       <span className="inline-flex rounded-full border px-4 py-2 text-sm font-semibold">
-                        {t.stage.testing}
+                        {project.storeType === "client" ? t.stage.client : t.stage.testing}
                       </span>
                     )}
                   </div>
@@ -172,3 +174,4 @@ export default function ProjectsCatalogSection({ onOpenCaseStudy }) {
     </section>
   );
 }
+

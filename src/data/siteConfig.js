@@ -1,4 +1,5 @@
 export const siteConfig = {
+  companyUrl: "https://elsersy-dev.ahmedelsersy101.workers.dev/",
   brandHandle: "AhmedelsersyX10",
   email: "ahmedelsersy101@gmail.com",
   phoneRaw: "201023324677",

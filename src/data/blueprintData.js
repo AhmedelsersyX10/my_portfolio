@@ -83,7 +83,7 @@ export const scaleOptions = [
     timeline: { ar: "8+ أسابيع", en: "8+ Weeks" },
     testingNote: {
       ar: "تغطية Unit/Widget/Integration متقدمة على غرار تطبيقَي أثير وإتقان + حزم أصول متقدمة.",
-      en: "Deep Unit/Widget/Integration coverage (like Athir & Itqan) + advanced native channels.",
+      en: "Deep Unit/Widget/Integration coverage (like Atheer & Itqan) + advanced native channels.",
     },
   },
 ];
@@ -145,3 +145,4 @@ export function generateBlueprint(categoryId, selectedFeatureIds, scaleId, local
     refAppId: category.refAppId,
   };
 }
+

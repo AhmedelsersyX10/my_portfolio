@@ -2,7 +2,7 @@ import { MessageCircle } from "lucide-react";
 import { MonogramMark } from "@/components/brand/BrandSignature";
 import { useLocale } from "@/hooks/useLocale";
 import { translations } from "@/data/translations";
-import { buildWhatsappUrl } from "@/data/siteConfig";
+import { buildWhatsappUrl, siteConfig } from "@/data/siteConfig";
 
 export default function Footer() {
   const { locale } = useLocale();
@@ -16,6 +16,7 @@ export default function Footer() {
             <MonogramMark className="h-7 w-7" />
             <span className="font-medium text-[var(--ink)]">{t.footer.rights}</span>
           </div>
+          <a href={`${siteConfig.companyUrl}?lang=${locale}`} target="_blank" rel="noopener noreferrer" className="font-semibold text-[var(--ink)] hover:underline">{locale === "ar" ? "موقع الشركة · Elsersy Labs" : "Company · Elsersy Labs"} ↗</a>
           <span>{t.footer.tagline}</span>
         </div>
       </footer>

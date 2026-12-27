@@ -68,7 +68,7 @@ export default function HeroSection() {
       <div className="relative mx-auto max-w-7xl px-4 pb-12 pt-8 sm:px-6 lg:px-10 lg:pb-16 lg:pt-12">
         {/* Top Editorial Micro-Eyebrow Strip */}
         <div className="mb-10 flex flex-wrap items-center justify-between gap-3 border-b border-[var(--line)] pb-4 text-[11px] font-semibold tracking-[0.14em] text-[var(--muted)] uppercase">
-          <span className="font-mono-num">{t.hero.eyebrowStart}</span>
+          <a className="font-mono-num hover:underline" href={`${siteConfig.companyUrl}?lang=${locale}`}>{t.hero.eyebrowStart} ↗</a>
           <span className="font-mono-num text-[var(--accent)]">{t.hero.eyebrowEnd}</span>
         </div>
 
@@ -126,6 +126,11 @@ export default function HeroSection() {
               </a>
             </div>
 
+            <a href={`${siteConfig.companyUrl}?lang=${locale}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 rounded-2xl border border-[var(--line)] bg-[var(--surface)] px-4 py-3 font-semibold text-sm text-[var(--ink)] hover:border-[var(--accent)]">
+              <img src={asset("elsersy-labs.svg")} alt="" className="h-8 w-8" />
+              <span>{locale === "ar" ? "الموقع الرسمي لشركتي Elsersy Labs" : "Visit my company · Elsersy Labs"}</span>
+              <ArrowUpRight className="h-4 w-4 text-[var(--accent)]" />
+            </a>
             {/* Interactive Blueprint Teaser */}
             <div>
               <button
@@ -209,3 +214,4 @@ export default function HeroSection() {
     </section>
   );
 }
+

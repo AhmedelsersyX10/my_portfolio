@@ -1,0 +1,14 @@
+[
+  {"id":"ghaith","ar":"غيث المسلم","en":"Ghaith Muslim","status":"play","url":"https://play.google.com/store/apps/details?id=com.ghaith.muslim.app","description":["القرآن والأذكار ومواقيت الصلاة في مكان واحد.","Prayer times, Quran reading and daily remembrance."]},
+  {"id":"snapsave","ar":"SnapSave","en":"SnapSave","status":"github","url":"https://ahmedelsersyx10.github.io/snapsave-releases/","description":["احفظ ملفات الصوت والفيديو وشغّلها على جهازك.","Save video and audio for offline playback."]},
+  {"id":"spendly","ar":"Spendly","en":"Spendly","status":"testing","description":["تتبّع مصروفاتك وحدّد ميزانية لكل فئة.","Track expenses and set a budget for each category."]},
+  {"id":"itqan","ar":"إتقان","en":"Itqan","status":"testing","description":["سمّع الآيات بصوتك وراجع أخطاء الحفظ دون إنترنت.","Recite aloud and review memorization mistakes offline."]},
+  {"id":"ayaat","ar":"آيات","en":"Ayaat","status":"testing","description":["اقرأ المصحف وتصفّح التفاسير وتابع ختمتك.","Read the Quran with commentary and track your progress."]},
+  {"id":"atheer","ar":"أثير","en":"Atheer","status":"testing","description":["استمع إلى تلاوات قرّائك المفضّلين دون اتصال.","Listen to your favorite Quran reciters offline."]},
+  {"id":"focusloop","ar":"FocusLoop","en":"FocusLoop","status":"testing","description":["نظّم جلسات التركيز وتابع عاداتك اليومية.","Plan focus sessions and build daily habits."]},
+  {"id":"billcraft","ar":"BillCraft","en":"BillCraft","status":"testing","description":["أنشئ فواتير وعروض أسعار بصيغة PDF.","Create PDF invoices, estimates and receipts."]},
+  {"id":"vidzip","ar":"VidZip","en":"VidZip","status":"testing","description":["اضغط الفيديو بالحجم المطلوب واستخرج الصوت.","Compress videos to a target size or extract audio."]},
+  {"id":"snappdf","ar":"SnapPDF","en":"SnapPDF","status":"testing","description":["امسح المستندات وادمج ملفات PDF واضغطها.","Scan documents, merge files and compress PDFs."]},
+  {"id":"playbox","ar":"PlayBox","en":"PlayBox","status":"testing","description":["مجموعة ألعاب وألغاز قصيرة تعمل دون إنترنت.","A collection of quick games and puzzles to play offline."]},
+  {"id":"indexpharma","ar":"إندكس فارما","en":"Index Pharma","status":"client","description":["منصة صيدلية تتيح للعميل اختيار الفرع، والبحث في المخزون، ورفع الوصفة، ثم متابعة الطلب من هاتفه.","A pharmacy ordering app where customers choose a branch, check stock, upload prescriptions and track orders."]}
+]
