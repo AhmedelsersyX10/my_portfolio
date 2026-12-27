@@ -81,7 +81,10 @@ export default function ProfileSection() {
           {/* Bio + Numbered Capabilities */}
           <div className="space-y-10 lg:col-span-7">
             <p className="text-base leading-relaxed text-[var(--muted)] sm:text-lg">
-              {t.profile.bio}
+              {t.profile.bio}{" "}
+              <a href={`https://elsersy-dev.ahmedelsersy101.workers.dev/?lang=${locale}`} className="text-[var(--accent)] font-semibold underline underline-offset-4">
+                {locale === "ar" ? "زيارة موقع Elsersy Labs" : "Visit Elsersy Labs"} ↗
+              </a>
             </p>
 
             {/* 6 Numbered Capabilities */}
@@ -217,3 +220,4 @@ export default function ProfileSection() {
     </section>
   );
 }
+

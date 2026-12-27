@@ -6,6 +6,8 @@ const STORAGE_KEY = "ae_portfolio_locale";
 export function LocaleProvider({ children }) {
   const [locale, setLocale] = useState(() => {
     try {
+      const requested = new URLSearchParams(location.search).get("lang");
+      if (requested === "ar" || requested === "en") return requested;
       const saved = localStorage.getItem(STORAGE_KEY);
       if (saved === "en" || saved === "ar") return saved;
     } catch {
@@ -44,3 +46,4 @@ export function LocaleProvider({ children }) {
     </LocaleContext.Provider>
   );
 }
+

@@ -51,10 +51,10 @@ export default function AppStageSection({ onOpenCaseStudy }) {
             </p>
           </div>
 
-          {/* 01 / 06 Counter + Prev/Next */}
+          {/* Project counter + Prev/Next */}
           <div className="flex items-center gap-3 self-start md:self-auto">
             <span className="font-mono-num text-sm font-semibold text-[var(--muted)]">
-              <strong className="text-[var(--ink)]">{project.number}</strong> / 0{projectsData.length}
+              <strong className="text-[var(--ink)]">{project.number}</strong> / {String(projectsData.length).padStart(2, "0")}
             </span>
             <button
               type="button"
@@ -195,7 +195,7 @@ export default function AppStageSection({ onOpenCaseStudy }) {
                   </a>
                 ) : (
                   <span className="inline-flex rounded-full border px-4 py-2 text-sm font-semibold">
-                    {t.stage.testing}
+                    {project.storeType === "client" ? t.stage.client : t.stage.testing}
                   </span>
                 )}
 
@@ -247,3 +247,4 @@ export default function AppStageSection({ onOpenCaseStudy }) {
     </section>
   );
 }
+

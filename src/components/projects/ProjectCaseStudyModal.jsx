@@ -238,7 +238,7 @@ export default function ProjectCaseStudyModal({ project, onClose }) {
               </a>
             ) : (
               <span className="inline-flex rounded-full border px-4 py-2 text-sm font-semibold">
-                {t.stage.testing}
+                {project.storeType === "client" ? t.stage.client : t.stage.testing}
               </span>
             )}
           </div>
@@ -247,3 +247,4 @@ export default function ProjectCaseStudyModal({ project, onClose }) {
     </div>
   );
 }
+

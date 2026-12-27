@@ -79,7 +79,7 @@ export default function ProjectsCatalogSection({ onOpenCaseStudy }) {
                   src={asset(project.banner[locale])}
                   alt={project.name[locale]}
                   loading="lazy"
-                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                  className={`h-full w-full ${project.banner[locale].startsWith("studio/") ? "object-contain" : "object-cover"} transition-transform duration-700 group-hover:scale-[1.03]`}
                 />
                 <div className="absolute inset-x-4 top-4 flex items-center justify-between">
                   <span className="font-mono-num rounded-full border border-white/25 bg-black/55 px-3 py-1 text-xs font-bold text-white backdrop-blur-md">
@@ -159,7 +159,7 @@ export default function ProjectsCatalogSection({ onOpenCaseStudy }) {
                       </a>
                     ) : (
                       <span className="inline-flex rounded-full border px-4 py-2 text-sm font-semibold">
-                        {t.stage.testing}
+                        {project.storeType === "client" ? t.stage.client : t.stage.testing}
                       </span>
                     )}
                   </div>
@@ -172,3 +172,4 @@ export default function ProjectsCatalogSection({ onOpenCaseStudy }) {
     </section>
   );
 }
+

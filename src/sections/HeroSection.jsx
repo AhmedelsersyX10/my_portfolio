@@ -68,7 +68,7 @@ export default function HeroSection() {
       <div className="relative mx-auto max-w-7xl px-4 pb-12 pt-8 sm:px-6 lg:px-10 lg:pb-16 lg:pt-12">
         {/* Top Editorial Micro-Eyebrow Strip */}
         <div className="mb-10 flex flex-wrap items-center justify-between gap-3 border-b border-[var(--line)] pb-4 text-[11px] font-semibold tracking-[0.14em] text-[var(--muted)] uppercase">
-          <span className="font-mono-num">{t.hero.eyebrowStart}</span>
+          <a className="font-mono-num hover:underline" href={`https://elsersy-dev.ahmedelsersy101.workers.dev/?lang=${locale}`}>{t.hero.eyebrowStart} ↗</a>
           <span className="font-mono-num text-[var(--accent)]">{t.hero.eyebrowEnd}</span>
         </div>
 
@@ -209,3 +209,4 @@ export default function HeroSection() {
     </section>
   );
 }
+

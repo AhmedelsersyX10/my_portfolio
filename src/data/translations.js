@@ -1,3 +1,9 @@
+import { projectsData } from "./projectsData.js";
+
+const live = projectsData.filter(p => p.storeUrl);
+const available = locale => live.map(p => p.name[locale].split(/[:—]/)[0].trim()).join(locale === "ar" ? "، " : ", ");
+const testingCount = projectsData.filter(p => p.storeType === "testing").length;
+
 export const translations = {
   ar: {
     brandName: "أحمد السرسى",
@@ -14,7 +20,7 @@ export const translations = {
     langToggle: "EN",
     langToggleAria: "Switch to English",
     hero: {
-      eyebrowStart: "AHMED ELSERSY · MOBILE PRODUCT ENGINEER",
+      eyebrowStart: "FOUNDER · ELSERSY LABS",
       eyebrowEnd: "FLUTTER · CLEAN ARCHITECTURE · GOOGLE PLAY",
       availability: "متاح لمشاريع جديدة وتعاقدات التطوير",
       subtitle: "مهندس تطبيقات ومنتجات رقمية عبر Flutter",
@@ -27,7 +33,7 @@ export const translations = {
         "مرحباً أحمد، تصفحت البورتفوليو الخاص بك وأود مناقشة فكرة مشروع تطبيق جديد.",
       badges: ["Clean Architecture", "Offline-First AI", "Google Play"],
       stats: [
-        { value: 8, prefix: "", suffix: "", label: "تطبيقات طوّرتها" },
+        { value: projectsData.length, prefix: "", suffix: "", label: "مشروع تطبيق" },
         { value: 2, prefix: "", suffix: "", label: "سنتان خبرة في Flutter وهندسة التطبيقات" },
         { value: 1400, prefix: "+", suffix: "", label: "اختبار برمجي مؤتمت وتغطية هندسية" },
       ],
@@ -35,11 +41,12 @@ export const translations = {
     stage: {
       chapter: "01",
       eyebrow: "منصة استعراض التطبيقات",
-      title: "تطبيقان متاحان وستة قيد الاختبار",
+      title: "منتجاتي ومشاريع العملاء",
       subtitle:
-        "غيث المسلم وSnapSave متاحان الآن. آيات وأثير وإتقان وSpendly وSnapPDF وPlayBox قيد الاختبار.",
+        `متاح الآن — ${available("ar")}. قيد الاختبار — ${testingCount}. إندكس فارما مشروع لعميل.`,
       openCaseStudy: "استعراض دراسة الحالة",
       testing: "قيد الاختبار",
+      client: "مشروع لعميل",
       visitPlayStore: "فتح على Google Play",
       visitReleasePage: "فتح صفحة الإصدارات الرسمية",
       screensHint: "تصفّح شاشات التطبيق",
@@ -49,13 +56,14 @@ export const translations = {
       eyebrow: "كتالوج المشاريع",
       title: "التطبيقات ودراسات الحالة",
       subtitle:
-        "كل تطبيق في هذه القائمة مبني بمعمارية Feature-First Clean Architecture ومصمم ليعمل بكفاءة عالية على أرض الواقع.",
+        "استكشف خصائص كل مشروع وتحدياته وشاشاته بالعربية والإنجليزية.",
       filters: [
-        { id: "all", label: "الكل (8)" },
+        { id: "all", label: `الكل (${projectsData.length})` },
         { id: "islamic", label: "تطبيقات قرآنية وإسلامية" },
         { id: "finance", label: "المالية والإنتاجية" },
         { id: "media", label: "أدوات وميديا" },
         { id: "games", label: "ألعاب" },
+        { id: "client", label: "أعمال العملاء" },
       ],
       caseStudyBtn: "دراسة الحالة والشاشات",
       liveBtnPlay: "Google Play",
@@ -97,7 +105,7 @@ export const translations = {
       eyebrow: "الهوية الهندسية والمسيرة",
       title: "خبرة تجمع بين دقة الواجهة وصلابة البنية",
       bio:
-        "أنا أحمد حسام السرسى، مهندس تطبيقات Flutter بخبرة تتجاوز سنتين. أطلقت غيث المسلم وSnapSave، وأختبر حالياً ستة تطبيقات تشمل التحقق الصوتي من التلاوة وإدارة المصروفات وأدوات PDF والألعاب.",
+        "أنا أحمد حسام السرسى، مؤسس Elsersy Labs ومهندس تطبيقات Flutter. أطوّر منتجاتي الخاصة وأعمل مباشرةً مع العملاء لبناء تطبيقات بالعربية والإنجليزية.",
       capabilitiesTitle: "ما أتقنه في كل مشروع",
       capabilities: [
         {
@@ -222,7 +230,7 @@ export const translations = {
     langToggle: "عربي",
     langToggleAria: "التبديل إلى العربية",
     hero: {
-      eyebrowStart: "AHMED ELSERSY · MOBILE PRODUCT ENGINEER",
+      eyebrowStart: "FOUNDER · ELSERSY LABS",
       eyebrowEnd: "FLUTTER · CLEAN ARCHITECTURE · GOOGLE PLAY",
       availability: "Available for new projects & product partnerships",
       subtitle: "Flutter Mobile Product Engineer",
@@ -235,7 +243,7 @@ export const translations = {
         "Hi Ahmed, I reviewed your portfolio and would like to discuss a new Flutter mobile app project.",
       badges: ["Clean Architecture", "Offline-First AI", "Google Play"],
       stats: [
-        { value: 8, prefix: "", suffix: "", label: "Apps Built" },
+        { value: projectsData.length, prefix: "", suffix: "", label: "App projects" },
         { value: 2, prefix: "", suffix: "", label: "Years Building with Flutter" },
         { value: 1400, prefix: "+", suffix: "", label: "Automated Tests Across Apps" },
       ],
@@ -243,11 +251,12 @@ export const translations = {
     stage: {
       chapter: "01",
       eyebrow: "Interactive App Stage",
-      title: "Two released, six in testing",
+      title: "My products and client work",
       subtitle:
-        "Ghaith Muslim and SnapSave are available now. Ayaat, Athir, Itqan, Spendly, SnapPDF and PlayBox are in testing.",
+        `Available now — ${available("en")}. In testing — ${testingCount}. Index Pharma is a client project.`,
       openCaseStudy: "Read Case Study",
       testing: "In testing",
+      client: "Client project",
       visitPlayStore: "Open on Google Play",
       visitReleasePage: "Open Official Releases Page",
       screensHint: "Browse App Screens",
@@ -259,11 +268,12 @@ export const translations = {
       subtitle:
         "Explore the features, architecture and screenshots of each app.",
       filters: [
-        { id: "all", label: "All (8)" },
+        { id: "all", label: `All (${projectsData.length})` },
         { id: "islamic", label: "Quran & Islamic" },
         { id: "finance", label: "Finance & Productivity" },
         { id: "media", label: "Media & Utilities" },
         { id: "games", label: "Games" },
+        { id: "client", label: "Client work" },
       ],
       caseStudyBtn: "Case Study & Screens",
       liveBtnPlay: "Google Play",
@@ -305,7 +315,7 @@ export const translations = {
       eyebrow: "Engineering Profile",
       title: "Crafted UI precision backed by resilient architecture",
       bio:
-        "I'm Ahmed Hossam Elsersy, a Flutter engineer with 2+ years of experience. I released Ghaith Muslim and SnapSave and am testing six more apps, including an offline recitation checker, a personal finance tracker, a PDF toolkit, and offline mini-games.",
+        "I’m Ahmed Hossam Elsersy, founder of Elsersy Labs and a Flutter engineer. I build my own products and work directly with clients on Arabic and English apps.",
       capabilitiesTitle: "What I bring to every build",
       capabilities: [
         {
@@ -416,3 +426,4 @@ export const translations = {
     },
   },
 };
+
